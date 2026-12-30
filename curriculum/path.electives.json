@@ -1,0 +1,91 @@
+{
+  "curriculum_version": "3.0.0",
+  "document_type": "elective_path",
+  "last_updated": "2026-10-23",
+  "modules": [
+    {
+      "cognitive_load": "moderate",
+      "contains_foundational_hard_concepts": false,
+      "entry_item_ids": [
+        "elective-01"
+      ],
+      "id": "module-17",
+      "learning_goal": "Keep advanced Go and backend topics without blocking the core learner path.",
+      "number": 17,
+      "order": 17,
+      "pacing": "moderate",
+      "path": "electives/advanced-electives",
+      "phase": "elective",
+      "portfolio_output": false,
+      "prerequisites": [
+        "module-16"
+      ],
+      "readme_contract": {
+        "contract_id": "elective-module.v3",
+        "documentation_mode": "elective-overview"
+      },
+      "recommended_break_after": false,
+      "required": false,
+      "source_legacy_section_ids": [],
+      "status": "stable",
+      "tags": [
+        "elective"
+      ],
+      "terminal_item_ids": [
+        "elective-26"
+      ],
+      "title": "Advanced Electives"
+    }
+  ],
+  "name": "The Go Engineer v3 — Advanced Electives",
+  "path": {
+    "entry_item_id": "elective-01",
+    "notes": "Electives are optional deepening tracks. They may reference the core path but must never block the core path.",
+    "ordered_item_ids": [
+      "elective-01",
+      "elective-02",
+      "elective-03",
+      "elective-04",
+      "elective-05",
+      "elective-06",
+      "elective-07",
+      "elective-08",
+      "elective-09",
+      "elective-10",
+      "elective-11",
+      "elective-12",
+      "elective-13",
+      "elective-14",
+      "elective-15",
+      "elective-16",
+      "elective-17",
+      "elective-18",
+      "elective-19",
+      "elective-20",
+      "elective-21",
+      "elective-22",
+      "elective-23",
+      "elective-24",
+      "elective-25",
+      "elective-26"
+    ],
+    "recommended_after": [
+      "core-16-15"
+    ],
+    "required_for_core": false,
+    "terminal_item_ids": [
+      "elective-26"
+    ]
+  },
+  "repository_structure": [
+    "curriculum/electives/advanced-electives/manifest.json",
+    "curriculum/path.core.json",
+    "curriculum/path.electives.json",
+    "docs/",
+    "electives/advanced-electives",
+    "internal/tools/curriculum/",
+    "scripts/"
+  ],
+  "schema_version": "3.1.0",
+  "status": "stable"
+}

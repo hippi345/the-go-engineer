@@ -1,0 +1,32 @@
+{
+  "curriculum_version": "3.0.0",
+  "document_type": "curriculum_expected",
+  "inventory": {
+    "assessments": 48,
+    "concepts": 69,
+    "core_items": 421,
+    "core_modules": 18,
+    "elective_items": 26,
+    "elective_modules": 1,
+    "opslane_milestones": 14,
+    "path_assessment_items": 57,
+    "path_project_items": 28,
+    "projects": 29,
+    "shared_readme_bindings": 15,
+    "starter_parity_projects": 27,
+    "total_items": 447,
+    "total_modules": 19
+  },
+  "last_updated": "2026-10-23",
+  "locked_modules": [
+    "module-00",
+    "module-01",
+    "module-02",
+    "module-03",
+    "module-04"
+  ],
+  "name": "The Go Engineer v3 — Expected Inventory",
+  "purpose": "Single source of truth for curriculum inventory counts, canonical dates, and locked modules. Validators read these values instead of hardcoding magic numbers in Go.",
+  "schema_version": "3.1.0",
+  "status": "stable"
+}
